@@ -1,0 +1,71 @@
+api.go
+  s_19c056184d44db::t_66a092e07cbea4 1-104,106-240,245-297,299
+  s_19c056184d44db::t_4c801a66724001 105,241-244
+  s_19c056184d44db::t_e0a743440162c1 298
+.dockerignore
+  s_19c056184d44db::t_928ff5b256d079 1-8
+Dockerfile
+  s_19c056184d44db::t_928ff5b256d079 1-14
+README.md
+  s_19c056184d44db::t_1eec29c5cb7334 1-50
+devices.go
+  s_19c056184d44db::t_66a092e07cbea4 1-7,9-77,79,82,86-87,90,92-93,125-203
+  s_19c056184d44db::t_4c801a66724001 8,78,80-81,83-85,88-89,91,94-124
+admin.html
+  s_19c056184d44db::t_90cbd532c528e2 34
+  s_19c056184d44db::t_66a092e07cbea4 1-33,35-39
+admin.js
+  s_19c056184d44db::t_90cbd532c528e2 39
+  s_19c056184d44db::t_66a092e07cbea4 1-38,40-95,97-129
+  s_19c056184d44db::t_9596e1b114e21d 96
+go.mod
+  s_19c056184d44db::t_66a092e07cbea4 1-18
+deploy/nginx.conf
+  s_19c056184d44db::t_928ff5b256d079 1-38
+admin.go
+  s_19c056184d44db::t_133f6391a38474 1-87,89-99,107-175
+  s_19c056184d44db::t_90cbd532c528e2 88,100-106
+api_test.go
+  s_19c056184d44db::t_66a092e07cbea4 1-178,195-291,308-369
+  s_19c056184d44db::t_4c801a66724001 179-194
+  s_19c056184d44db::t_90cbd532c528e2 292-307
+huawei_test.go
+  s_19c056184d44db::t_7ff3d87310608a 1-222
+.gitignore
+  s_19c056184d44db::t_66a092e07cbea4 1-11
+huawei.go
+  s_19c056184d44db::t_b3ad6d2855c269 1-201
+docs/aliyun-deploy.md
+  s_19c056184d44db::t_d059886e16bde1 288-297
+  s_19c056184d44db::t_b33bd88e16754c 1-287
+main.go
+  s_19c056184d44db::t_133f6391a38474 1-118
+push.go
+  s_19c056184d44db::t_4c801a66724001 103,110
+  s_19c056184d44db::t_66a092e07cbea4 1-102,104-109,111-223
+store.go
+  s_19c056184d44db::t_66a092e07cbea4 1-185
+admin.css
+  s_19c056184d44db::t_66a092e07cbea4 1-65
+compose.yaml
+  s_19c056184d44db::t_70a71214a08ec1 8
+  s_19c056184d44db::t_928ff5b256d079 1-7,9-44
+go.sum
+  s_19c056184d44db::t_baed4509a51c85 1-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "7b7e26958feb5bff66ce94a1ee1b75a24dd882dc",
+  "prompts": {},
+  "sessions": {
+    "s_19c056184d44db": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dfc-0e18-70e3-9587-b775aaccd260",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "夏礼华 <xlh4909@ly.com>"
+    }
+  }
+}
