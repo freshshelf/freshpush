@@ -1,8 +1,0 @@
-# Allow only the root Go package and embedded admin assets.
-**
-!go.mod
-!go.sum
-!/*.go
-!/*.html
-!/*.js
-!/*.css
