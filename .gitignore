@@ -1,0 +1,11 @@
+/freshpush
+/data/
+/secrets/
+/backup/
+/.env
+*.db*
+*.key
+*.pem
+*.tgz
+*.tar.gz
+.DS_Store

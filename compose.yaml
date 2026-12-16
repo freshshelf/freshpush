@@ -1,0 +1,44 @@
+name: freshpush
+services:
+  freshpush:
+    image: freshpush:${FRESH_TAG:-local}
+    build: .
+    pull_policy: never
+    restart: unless-stopped
+    stop_grace_period: 120s
+    user: "10001:10001"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    ports:
+      - "127.0.0.1:8092:8080"
+      - "127.0.0.1:8093:8081"
+    environment:
+      FRESH_APPROVED: "${FRESH_APPROVED:-false}"
+      FRESH_VERIFY_CATEGORY: "${FRESH_VERIFY_CATEGORY:-MARKETING}"
+      FRESH_REMINDER_CATEGORY: "${FRESH_REMINDER_CATEGORY:-MARKETING}"
+    volumes:
+      - type: bind
+        source: ${FRESH_HOME:-/opt/fresh-push}/data
+        target: /data
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${FRESH_HOME:-/opt/fresh-push}/secrets
+        target: /run/secrets
+        read_only: true
+        bind:
+          create_host_path: false
+    tmpfs:
+      - /tmp:noexec,nosuid,nodev,size=16m,mode=1777
+    healthcheck:
+      test: ["CMD", "/freshpush", "healthcheck"]
+      interval: 30s
+      timeout: 5s
+      start_period: 10s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fresh Push · 推送管理</title>
+<link rel="stylesheet" href="/admin.css"><script defer src="/admin.js"></script>
+</head>
+<body>
+<header><div class="wrap"><span class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="7" fill="#1261ca"/><path d="m6 16 24-9-8 23-5-10-11-4Z" fill="white"/><path d="m16 21 9-10-11 8Z" fill="#1261ca"/></svg>Fresh Push</span><span>新鲜记 · 推送管理</span><button id="logout" hidden>退出</button></div></header>
+<main class="wrap">
+<section id="signin">
+ <div class="tag">维护者访问</div>
+ <h1>登录推送管理</h1>
+ <p>通过 SSH 隧道访问。管理口令仅在本页使用，刷新后需重新输入。</p>
+ <form id="login">
+ <label for="secret">管理口令</label>
+ <input id="secret" type="password" autocomplete="off" required spellcheck="false" placeholder="输入 admin.token 中的口令">
+ <button class="primary">登录</button>
+ </form>
+</section>
+<p role="alert" id="error" hidden></p>
+<div id="console" hidden>
+ <div class="bar"><h1>推送概览</h1><button id="reload">刷新</button></div>
+ <p id="approval"></p>
+ <div id="metrics"></div>
+ <nav id="tabs" aria-label="管理功能"></nav>
+ <section id="panel">
+ <div class="bar"><h2 id="panelTitle"></h2><button id="invite" class="primary" hidden>生成邀请码</button>
+ <form id="search" hidden><input id="request" placeholder="按请求编号查询" aria-label="请求编号" maxlength="96"><button>查询</button></form></div>
+ <p id="hint"></p><div id="records"></div>
+ </section>
+</div>
+<dialog id="reveal">
+ <h2 id="issued"></h2><p id="recipient"></p><p>仅展示一次。请通过安全渠道交给家庭管理员。</p>
+ <input id="value" readonly aria-label="新凭据">
+ <div class="bar"><button id="copy">复制</button><button class="primary" id="close">已保存，关闭</button></div>
+</dialog>
+</main>
+</body></html>
